@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Skill-Exchange</string>
+    <string name="tagline">Barter your skills, build your community</string>
+    <string name="login_title">Welcome to Skill-Exchange</string>
+    <string name="phone_hint">+91 XXXXXXXXXX</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_enter">Verify &amp; Enter</string>
+    <string name="skill_board">Skill Board</string>
+    <string name="post_need">Post a Need</string>
+    <string name="send_swap_offer">Send Swap Offer</string>
+    <string name="confirm_done">Confirm Done</string>
+    <string name="trust_score">Trust Score</string>
+    <string name="skill_points">Skill Points</string>
+</resources>
